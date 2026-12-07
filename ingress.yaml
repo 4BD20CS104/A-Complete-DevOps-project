@@ -1,0 +1,24 @@
+apiVersion: networking.k8s.io/v1
+kind: Ingress
+
+metadata:
+  name: gousiya-electronics-ingress
+  namespace: my-namespace
+
+spec:
+  ingressClassName: nginx
+
+  rules:
+  - host: gousiya-electronics.local
+
+    http:
+      paths:
+      - path: /
+        pathType: Prefix
+
+        backend:
+          service:
+            name: electronics-service
+
+            port:
+              number: 80

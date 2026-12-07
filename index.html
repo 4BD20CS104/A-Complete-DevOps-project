@@ -1,0 +1,1977 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gousiya Electronics | Pre-Owned TVs, Refrigerators & Washing Machines</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-alt: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #0f766e;
+      --primary-hover: #115e59;
+      --primary-light: #ccfbf1;
+      --accent: #f59e0b;
+      --accent-light: #fef3c7;
+      --danger: #dc2626;
+      --success: #16a34a;
+      --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.05);
+      --shadow-md: 0 4px 12px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 14px 30px rgba(15, 23, 42, 0.12);
+      --radius: 12px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    /* Top Announcement Bar */
+    .topbar {
+      background: #0f172a;
+      color: #e2e8f0;
+      font-size: 0.82rem;
+      text-align: center;
+      padding: 8px 16px;
+    }
+    .topbar strong {
+      color: #5eead4;
+    }
+
+    /* Header */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .nav-container {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+      cursor: pointer;
+    }
+
+    .brand-logo {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--primary), #0d9488);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 1.2rem;
+      letter-spacing: -0.5px;
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.2rem;
+      font-weight: 800;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .brand-text span {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .search-box {
+      flex: 1;
+      max-width: 440px;
+      position: relative;
+      min-width: 220px;
+    }
+
+    .search-box input {
+      width: 100%;
+      padding: 10px 14px 10px 38px;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      background: var(--surface-alt);
+      font-size: 0.92rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .search-box input:focus {
+      outline: none;
+      border-color: var(--primary);
+      background: var(--surface);
+    }
+
+    .search-icon {
+      position: absolute;
+      left: 13px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-muted);
+      pointer-events: none;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cart-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #fff;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .cart-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .cart-badge {
+      background: #fff;
+      color: var(--primary);
+      font-size: 0.78rem;
+      font-weight: 800;
+      min-width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      display: inline-grid;
+      place-items: center;
+      padding: 0 6px;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(120deg, #0f172a 0%, #134e4a 100%);
+      color: #fff;
+      padding: 44px 20px;
+    }
+
+    .hero-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(94, 234, 212, 0.15);
+      border: 1px solid rgba(94, 234, 212, 0.35);
+      color: #99f6e4;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    .hero h2 {
+      font-size: clamp(1.75rem, 3.4vw, 2.55rem);
+      line-height: 1.15;
+      font-weight: 800;
+      margin-bottom: 14px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      font-size: 1rem;
+      max-width: 560px;
+      margin-bottom: 22px;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .hero-stat {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 10px 14px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+    }
+    .hero-stat strong {
+      display: block;
+      color: #5eead4;
+      font-size: 1rem;
+    }
+
+    .hero-categories {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .hero-cat-card {
+      background: rgba(255, 255, 255, 0.09);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius);
+      padding: 18px 12px;
+      text-align: center;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.2s, border-color 0.2s;
+      color: #fff;
+    }
+
+    .hero-cat-card:hover {
+      transform: translateY(-3px);
+      background: rgba(255, 255, 255, 0.15);
+      border-color: #5eead4;
+    }
+
+    .hero-cat-card svg {
+      margin-bottom: 8px;
+      color: #5eead4;
+    }
+
+    .hero-cat-card h3 {
+      font-size: 0.95rem;
+      font-weight: 700;
+    }
+
+    .hero-cat-card span {
+      font-size: 0.76rem;
+      color: #cbd5e1;
+    }
+
+    /* Main Content */
+    main {
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    /* Filter Bar */
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 24px;
+      background: var(--surface);
+      padding: 14px 18px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .category-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tab-btn {
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      padding: 8px 16px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.18s;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .filter-selects {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .filter-selects select {
+      padding: 8px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 0.86rem;
+      cursor: pointer;
+    }
+
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Product Grid */
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(278px, 1fr));
+      gap: 20px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .product-visual {
+      background: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+      height: 195px;
+      position: relative;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .badge-top-left {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .cond-mint {
+      background: #dcfce7;
+      color: #166534;
+    }
+
+    .cond-good {
+      background: #fef3c7;
+      color: #92400e;
+    }
+
+    .cond-value {
+      background: #e0e7ff;
+      color: #3730a3;
+    }
+
+    .badge-top-right {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: #0f172a;
+      color: #fff;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+    }
+
+    .product-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-meta-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      margin-bottom: 4px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+
+    .product-title {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 6px;
+      line-height: 1.3;
+    }
+
+    .product-specs {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-bottom: 14px;
+    }
+
+    .price-row {
+      margin-top: auto;
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .price-now {
+      font-size: 1.32rem;
+      font-weight: 800;
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .price-mrp {
+      font-size: 0.85rem;
+      color: #94a3b8;
+      text-decoration: line-through;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-actions {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 8px;
+    }
+
+    .btn {
+      padding: 9px 12px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: all 0.16s;
+      text-align: center;
+    }
+
+    .btn-outline {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--text);
+    }
+
+    .btn-outline:hover {
+      background: var(--surface-alt);
+      border-color: #cbd5e1;
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-hover);
+    }
+
+    .btn-added {
+      background: #16a34a;
+      color: #fff;
+    }
+
+    .btn-disabled {
+      background: #cbd5e1;
+      color: #64748b;
+      cursor: not-allowed;
+    }
+
+    /* Empty State */
+    .empty-state {
+      text-align: center;
+      padding: 56px 20px;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    .empty-state h3 {
+      margin-bottom: 6px;
+    }
+
+    .empty-state p {
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    /* Quality Assurance Section */
+    .trust-section {
+      margin-top: 52px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px;
+    }
+
+    .trust-section h2 {
+      font-size: 1.3rem;
+      margin-bottom: 6px;
+    }
+
+    .trust-section > p {
+      color: var(--text-muted);
+      font-size: 0.94rem;
+      margin-bottom: 22px;
+    }
+
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .trust-item {
+      background: var(--bg);
+      padding: 16px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .trust-item h4 {
+      font-size: 0.96rem;
+      margin-bottom: 5px;
+      color: var(--primary);
+    }
+
+    .trust-item p {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      padding: 36px 20px;
+      margin-top: 40px;
+    }
+
+    .footer-inner {
+      max-width: 1240px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 24px;
+    }
+
+    footer h3, footer h4 {
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    footer p, footer li {
+      font-size: 0.86rem;
+      line-height: 1.65;
+      list-style: none;
+    }
+
+    .footer-bottom {
+      max-width: 1240px;
+      margin: 26px auto 0;
+      padding-top: 18px;
+      border-top: 1px solid #1e293b;
+      font-size: 0.8rem;
+      color: #94a3b8;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    /* Modals & Drawer */
+    .overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      backdrop-filter: blur(2px);
+      z-index: 90;
+      display: none;
+    }
+
+    .overlay.open {
+      display: block;
+    }
+
+    .modal {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: min(640px, 92vw);
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border-radius: 16px;
+      box-shadow: var(--shadow-lg);
+      z-index: 100;
+      display: none;
+      padding: 24px;
+    }
+
+    .modal.open {
+      display: block;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .close-btn {
+      background: var(--surface-alt);
+      border: none;
+      width: 34px;
+      height: 34px;
+      border-radius: 999px;
+      font-size: 1.2rem;
+      cursor: pointer;
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .close-btn:hover {
+      background: #e2e8f0;
+    }
+
+    .detail-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .detail-visual {
+      background: var(--surface-alt);
+      border-radius: 12px;
+      padding: 20px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--border);
+    }
+
+    .specs-list {
+      margin: 12px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .specs-list div {
+      display: flex;
+      justify-content: space-between;
+      padding: 7px 0;
+      font-size: 0.86rem;
+      border-bottom: 1px solid var(--border);
+      gap: 10px;
+    }
+
+    .specs-list span:first-child {
+      color: var(--text-muted);
+    }
+
+    .specs-list span:last-child {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .check-list {
+      margin-top: 10px;
+      font-size: 0.84rem;
+      color: #166534;
+      background: #f0fdf4;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #bbf7d0;
+    }
+
+    /* Cart Drawer */
+    .drawer {
+      position: fixed;
+      top: 0;
+      right: 0;
+      width: min(420px, 100vw);
+      height: 100vh;
+      background: var(--surface);
+      z-index: 100;
+      box-shadow: -8px 0 30px rgba(15, 23, 42, 0.16);
+      display: flex;
+      flex-direction: column;
+      transform: translateX(100%);
+      transition: transform 0.25s ease;
+    }
+
+    .drawer.open {
+      transform: translateX(0);
+    }
+
+    .drawer-header {
+      padding: 18px 20px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .drawer-body {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      gap: 12px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: center;
+    }
+
+    .cart-thumb {
+      width: 64px;
+      height: 64px;
+      background: var(--surface-alt);
+      border-radius: 8px;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+    }
+
+    .cart-item-info {
+      flex: 1;
+    }
+
+    .cart-item-info h4 {
+      font-size: 0.9rem;
+      line-height: 1.25;
+      margin-bottom: 3px;
+    }
+
+    .cart-item-info span {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .cart-item-price {
+      font-weight: 700;
+      font-size: 0.95rem;
+      margin-top: 3px;
+    }
+
+    .remove-btn {
+      background: none;
+      border: none;
+      color: var(--danger);
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 4px 6px;
+    }
+
+    .drawer-footer {
+      padding: 18px 20px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+    }
+
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+    }
+
+    .summary-total {
+      font-size: 1.12rem;
+      font-weight: 800;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+      margin-bottom: 14px;
+    }
+
+    /* Checkout Form */
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.83rem;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 9px 11px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0f172a;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 500;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s;
+      z-index: 120;
+      box-shadow: var(--shadow-md);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 860px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+      }
+      .detail-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .hero-categories {
+        grid-template-columns: 1fr;
+      }
+      .nav-container {
+        gap: 10px;
+      }
+      .search-box {
+        order: 3;
+        max-width: 100%;
+        flex-basis: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Info Strip -->
+  <div class="topbar">
+    Quality Pre-Owned Appliances • <strong>Live Demo Before Payment</strong> • Only TVs, Refrigerators &amp; Washing Machines
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="nav-container">
+      <div class="brand" onclick="resetFilters()">
+        <div class="brand-logo">GE</div>
+        <div class="brand-text">
+          <h1>Gousiya Electronics</h1>
+          <span>Trusted Second-Hand Home Appliances</span>
+        </div>
+      </div>
+
+      <div class="search-box">
+        <svg class="search-icon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchInput" placeholder="Search Sony TV, LG Fridge, Bosch Washer..." />
+      </div>
+
+      <div class="header-actions">
+        <button class="cart-btn" id="openCartBtn" aria-label="Open Cart">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          Cart <span class="cart-badge" id="cartCount">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-pill">25-Point Technician Tested • Ready Stock</div>
+        <h2>Affordable Second-Hand TVs, Fridges &amp; Washing Machines</h2>
+        <p>
+          At <strong>Gousiya Electronics</strong>, every appliance is thoroughly inspected, deep-cleaned, and load-tested by certified technicians so you save up to 55% with complete peace of mind.
+        </p>
+        <div class="hero-badges">
+          <div class="hero-stat">
+            <strong>Up to 55% Off</strong>
+            Compared to New MRP
+          </div>
+          <div class="hero-stat">
+            <strong>100% Tested</strong>
+            Cooling, Panel &amp; Motor
+          </div>
+          <div class="hero-stat">
+            <strong>Same-Day</strong>
+            Local Delivery &amp; Demo
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-categories">
+        <button class="hero-cat-card" onclick="selectCategory('TV')">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="2" y="4" width="20" height="13" rx="2"></rect>
+            <path d="M8 21h8M12 17v4"></path>
+          </svg>
+          <h3>Televisions</h3>
+          <span id="count-TV">0 Available</span>
+        </button>
+
+        <button class="hero-cat-card" onclick="selectCategory('Refrigerator')">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="5" y="2" width="14" height="20" rx="2"></rect>
+            <line x1="5" y1="10" x2="19" y2="10"></line>
+            <line x1="8" y1="6" x2="8" y2="8"></line>
+            <line x1="8" y1="13" x2="8" y2="17"></line>
+          </svg>
+          <h3>Refrigerators</h3>
+          <span id="count-Refrigerator">0 Available</span>
+        </button>
+
+        <button class="hero-cat-card" onclick="selectCategory('Washing Machine')">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+            <circle cx="12" cy="13" r="4.5"></circle>
+            <line x1="7" y1="5.5" x2="11" y2="5.5"></line>
+            <circle cx="16.5" cy="5.5" r="0.8" fill="currentColor"></circle>
+          </svg>
+          <h3>Washing Machines</h3>
+          <span id="count-Washing Machine">0 Available</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main Catalog -->
+  <main>
+    <!-- Filters -->
+    <div class="controls-bar">
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab-btn active" data-cat="All">All Appliances</button>
+        <button class="tab-btn" data-cat="TV">TVs</button>
+        <button class="tab-btn" data-cat="Refrigerator">Refrigerators</button>
+        <button class="tab-btn" data-cat="Washing Machine">Washing Machines</button>
+      </div>
+
+      <div class="filter-selects">
+        <select id="brandFilter" aria-label="Filter by Brand">
+          <option value="All">All Brands</option>
+        </select>
+
+        <select id="conditionFilter" aria-label="Filter by Condition">
+          <option value="All">All Conditions</option>
+          <option value="Mint">Mint (9.5/10)</option>
+          <option value="Good">Good (8.5/10)</option>
+          <option value="Value">Value Deal (8/10)</option>
+        </select>
+
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="savings">Highest Savings %</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="results-meta">
+      <span id="resultsCount">Showing 0 appliances</span>
+      <span style="font-size: 0.82rem;">* Single verified units — grab before sold out</span>
+    </div>
+
+    <!-- Product Grid -->
+    <div class="product-grid" id="productGrid"></div>
+
+    <!-- Quality Assurance Section -->
+    <section class="trust-section">
+      <h2>Why Buy Pre-Owned from Gousiya Electronics?</h2>
+      <p>We specialize exclusively in three core home appliances so our technicians deliver deep category expertise.</p>
+      <div class="trust-grid">
+        <div class="trust-item">
+          <h4>TV Panel &amp; Audio Check</h4>
+          <p>Zero dead pixels, verified HDMI/Wi-Fi ports, original backlight health tested for 24 continuous hours.</p>
+        </div>
+        <div class="trust-item">
+          <h4>Refrigerator Compressor Test</h4>
+          <p>Gas pressure, thermostat cut-off, door gasket seal, and rapid ice-cooling verified before listing.</p>
+        </div>
+        <div class="trust-item">
+          <h4>Washer Drum &amp; Spin Test</h4>
+          <p>Motor bearings, drain pump, inlet valve, and high-RPM spin balance inspected with full load.</p>
+        </div>
+        <div class="trust-item">
+          <h4>Pay on Delivery / Store Pickup</h4>
+          <p>Inspect the appliance running live at your doorstep or at our showroom before completing payment.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <h3>Gousiya Electronics</h3>
+        <p>Your neighborhood destination for clean, tested second-hand TVs, Refrigerators, and Washing Machines.</p>
+      </div>
+      <div>
+        <h4>Categories Sold</h4>
+        <ul>
+          <li>• LED &amp; 4K Smart TVs (22" to 55")</li>
+          <li>• Single &amp; Double Door Refrigerators</li>
+          <li>• Front Load, Top Load &amp; Semi-Auto Washers</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Store Hours &amp; Contact</h4>
+        <p>
+          Mon – Sun: 10:00 AM – 9:00 PM<br />
+          Phone: +91 9986275375<br />
+          Ahamed Nagar, Davangere
+        </p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="yearNow"></span> Gousiya Electronics. All rights reserved.</span>
+      <span>All appliances are sold after live inspection &amp; demo (no warranty provided).</span>
+    </div>
+  </footer>
+
+  <!-- Overlay -->
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Product Details Modal -->
+  <div class="modal" id="detailModal" role="dialog" aria-modal="true">
+    <div class="modal-header">
+      <div>
+        <span id="modalCategoryTag" style="font-size:0.78rem;font-weight:700;color:var(--primary);text-transform:uppercase;"></span>
+        <h3 id="modalTitle" style="font-size:1.2rem;margin-top:2px;"></h3>
+      </div>
+      <button class="close-btn" onclick="closeModals()" aria-label="Close">&times;</button>
+    </div>
+    <div class="detail-grid">
+      <div class="detail-visual" id="modalVisual"></div>
+      <div>
+        <div style="display:flex;align-items:baseline;gap:10px;margin-bottom:8px;">
+          <span id="modalPrice" style="font-size:1.5rem;font-weight:800;"></span>
+          <span id="modalMrp" style="color:#94a3b8;text-decoration:line-through;font-size:0.95rem;"></span>
+        </div>
+        <p id="modalDesc" style="font-size:0.88rem;color:var(--text-muted);"></p>
+
+        <div class="specs-list" id="modalSpecs"></div>
+
+        <div class="check-list" id="modalChecks"></div>
+
+        <div style="margin-top:16px;display:flex;gap:10px;">
+          <button class="btn btn-primary" id="modalAddBtn" style="flex:1;padding:11px;">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true">
+    <div class="modal-header">
+      <div>
+        <h3>Complete Your Order / Booking</h3>
+        <span style="font-size:0.82rem;color:var(--text-muted);">Reserve your second-hand appliance before someone else grabs it</span>
+      </div>
+      <button class="close-btn" onclick="closeModals()" aria-label="Close">&times;</button>
+    </div>
+    <form id="checkoutForm">
+      <div class="form-group">
+        <label for="custName">Full Name *</label>
+        <input type="text" id="custName" required placeholder="e.g., Imran Khan" />
+      </div>
+      <div class="form-group">
+        <label for="custPhone">Mobile Number *</label>
+        <input type="tel" id="custPhone" required pattern="[0-9+\-\s]{10,15}" placeholder="e.g., 9986275375" />
+      </div>
+      <div class="form-group">
+        <label for="deliveryType">Fulfillment Option *</label>
+        <select id="deliveryType">
+          <option value="Home Delivery (Pay after Demo)">Home Delivery + Live Demo (₹300 flat fee)</option>
+          <option value="Showroom Pickup">Self Pickup from Gousiya Electronics (Free)</option>
+        </select>
+      </div>
+      <div class="form-group" id="addressGroup">
+        <label for="custAddress">Delivery Address *</label>
+        <textarea id="custAddress" rows="2" required placeholder="House No, Street, Area, Landmark"></textarea>
+      </div>
+      <div class="form-group">
+        <label for="payMethod">Payment Mode</label>
+        <select id="payMethod">
+          <option value="UPI / Cash on Delivery">UPI / Cash after Inspection</option>
+          <option value="Card at Store / Delivery">Debit / Credit Card</option>
+        </select>
+      </div>
+      <div id="checkoutSummaryBox" style="background:var(--surface-alt);padding:12px;border-radius:8px;margin-bottom:14px;font-size:0.88rem;"></div>
+      <button type="submit" class="btn btn-primary" style="width:100%;padding:12px;font-size:0.95rem;">
+        Confirm Booking at Gousiya Electronics
+      </button>
+    </form>
+  </div>
+
+  <!-- Order Confirmation Modal -->
+  <div class="modal" id="successModal" role="dialog" aria-modal="true" style="max-width:460px;text-align:center;">
+    <div style="width:56px;height:56px;background:#dcfce7;color:#16a34a;border-radius:999px;display:grid;place-items:center;margin:0 auto 12px;font-size:1.7rem;font-weight:800;">
+      ✓
+    </div>
+    <h3 style="margin-bottom:6px;">Booking Confirmed!</h3>
+    <p id="successMsg" style="font-size:0.9rem;color:var(--text-muted);margin-bottom:16px;"></p>
+    <div id="orderRefBox" style="background:var(--surface-alt);padding:12px;border-radius:8px;font-size:0.86rem;margin-bottom:16px;text-align:left;"></div>
+    <button class="btn btn-primary" onclick="closeModals()" style="width:100%;padding:11px;">Continue Browsing</button>
+  </div>
+
+  <!-- Shopping Cart Drawer -->
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping Cart">
+    <div class="drawer-header">
+      <h3>Your Cart (<span id="drawerCount">0</span>)</h3>
+      <button class="close-btn" onclick="closeCart()" aria-label="Close Cart">&times;</button>
+    </div>
+    <div class="drawer-body" id="cartItemsContainer"></div>
+    <div class="drawer-footer" id="cartFooter" style="display:none;">
+      <div class="summary-row">
+        <span>Items Subtotal</span>
+        <span id="cartSubtotal" style="font-weight:700;">₹0</span>
+      </div>
+      <div class="summary-row" style="color:var(--success);">
+        <span>Total Savings vs MRP</span>
+        <span id="cartSavings" style="font-weight:700;">₹0</span>
+      </div>
+      <div class="summary-row summary-total">
+        <span>Estimated Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-primary" style="width:100%;padding:12px;font-size:0.95rem;" onclick="openCheckout()">
+        Proceed to Book &amp; Checkout
+      </button>
+    </div>
+  </aside>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script>
+    // Strict Catalog: ONLY TVs, Refrigerators, and Washing Machines (No Warranty)
+    const INVENTORY = [
+      {
+        id: "GE-TV-101",
+        category: "TV",
+        brand: "Sony",
+        title: 'Sony Bravia 43" Full HD Smart LED TV',
+        year: 2022,
+        condition: "Mint",
+        conditionScore: "9.5/10",
+        price: 18500,
+        mrp: 42900,
+        shortSpecs: '43" FHD • X-Reality Pro • 2 HDMI • Wi-Fi',
+        description: "Single-owner home-used Sony Bravia with crystal clear IPS panel, zero scratches, original remote, and wall-mount bracket included.",
+        specs: {
+          "Screen Size": "43 Inches (108 cm)",
+          "Resolution": "Full HD (1920 x 1080)",
+          "Model Year": "2022 (Used ~1.8 Years)",
+          "Smart Features": "YouTube, Netflix, Screen Mirroring",
+          "Ports": "2x HDMI, 2x USB, Optical Audio"
+        },
+        checks: "✓ 24-Hr Panel Burn-in Free ✓ Original Sony Remote ✓ Backlight 100% Healthy"
+      },
+      {
+        id: "GE-TV-102",
+        category: "TV",
+        brand: "LG",
+        title: 'LG 55" 4K Ultra HD WebOS Smart TV',
+        year: 2023,
+        condition: "Mint",
+        conditionScore: "9.5/10",
+        price: 28900,
+        mrp: 64990,
+        shortSpecs: '55" 4K UHD • Magic Remote • HDR10 • 20W',
+        description: "Large-screen 4K cinematic experience with LG WebOS AI ThinQ and Magic Remote. Ideal for living rooms.",
+        specs: {
+          "Screen Size": "55 Inches (139 cm)",
+          "Resolution": "4K Ultra HD (3840 x 2160)",
+          "Model Year": "2023 (Used ~1.5 Years)",
+          "Audio Output": "20W AI Sound",
+          "Accessories": "LG Magic Remote + Table Stand"
+        },
+        checks: "✓ 4K Upscaling Verified ✓ Zero Dead Pixels ✓ Wi-Fi & Bluetooth Tested"
+      },
+      {
+        id: "GE-TV-103",
+        category: "TV",
+        brand: "Samsung",
+        title: 'Samsung 32" HD Ready LED TV',
+        year: 2021,
+        condition: "Good",
+        conditionScore: "8.5/10",
+        price: 8200,
+        mrp: 18900,
+        shortSpecs: '32" HD • Clean View • 2 HDMI • USB Movie',
+        description: "Reliable bedroom or office TV with vibrant Samsung colors and Dolby Digital Plus sound.",
+        specs: {
+          "Screen Size": "32 Inches (80 cm)",
+          "Resolution": "HD Ready (1366 x 768)",
+          "Model Year": "2021",
+          "Smart TV": "No (Supports Fire TV / Set-Top Box)",
+          "Ports": "2x HDMI, 1x USB"
+        },
+        checks: "✓ Speaker Clarity Tested ✓ Power Board Inspected ✓ No Panel Lines"
+      },
+      {
+        id: "GE-TV-104",
+        category: "TV",
+        brand: "Xiaomi",
+        title: 'Mi 43" 4K Android PatchWall Smart TV',
+        year: 2022,
+        condition: "Good",
+        conditionScore: "8.5/10",
+        price: 14500,
+        mrp: 29999,
+        shortSpecs: '43" 4K • Android TV • Chromecast Built-in',
+        description: "Smooth Android TV interface with Google Assistant voice remote and built-in Chromecast.",
+        specs: {
+          "Screen Size": "43 Inches (108 cm)",
+          "Resolution": "4K UHD",
+          "Model Year": "2022",
+          "OS": "Android TV with Play Store",
+          "Ports": "3x HDMI, 2x USB, Ethernet"
+        },
+        checks: "✓ Voice Remote Paired ✓ All 3 HDMI Ports Tested ✓ Fresh Factory Reset"
+      },
+      {
+        id: "GE-RF-201",
+        category: "Refrigerator",
+        brand: "LG",
+        title: "LG 260L 3-Star Smart Inverter Double Door",
+        year: 2022,
+        condition: "Mint",
+        conditionScore: "9.5/10",
+        price: 14800,
+        mrp: 29990,
+        shortSpecs: "260 Litres • Frost-Free • Shiny Steel",
+        description: "Energy-efficient Smart Inverter compressor with multi-air flow cooling and toughened glass shelves. Clean, odor-free interior.",
+        specs: {
+          "Capacity": "260 Litres (Family of 3-4)",
+          "Door Type": "Double Door Frost-Free",
+          "Model Year": "2022",
+          "Compressor": "Smart Inverter (Quiet Operation)",
+          "Shelves": "3 Toughened Glass Shelves"
+        },
+        checks: "✓ -18°C Freezer Verified ✓ Tight Door Gasket ✓ Sanitized Interior"
+      },
+      {
+        id: "GE-RF-202",
+        category: "Refrigerator",
+        brand: "Samsung",
+        title: "Samsung 192L Direct Cool Single Door Fridge",
+        year: 2021,
+        condition: "Good",
+        conditionScore: "8.5/10",
+        price: 8900,
+        mrp: 17490,
+        shortSpecs: "192 Litres • 4-Star • Digital Inverter • Base Drawer",
+        description: "Compact single-door fridge with bottom base stand drawer for dry storage and stabilizer-free operation.",
+        specs: {
+          "Capacity": "192 Litres (1-2 Members)",
+          "Door Type": "Single Door Direct Cool",
+          "Model Year": "2021",
+          "Energy Rating": "4 Star",
+          "Special": "Base Stand Drawer + Door Lock"
+        },
+        checks: "✓ Original Gas Sealed ✓ Fast Ice Formation ✓ Auto Cut-off Checked"
+      },
+      {
+        id: "GE-RF-203",
+        category: "Refrigerator",
+        brand: "Whirlpool",
+        title: "Whirlpool 265L Intellifresh Convertible Fridge",
+        year: 2023,
+        condition: "Mint",
+        conditionScore: "9.5/10",
+        price: 15500,
+        mrp: 31500,
+        shortSpecs: "265L • 5-in-1 Convertible • Frost-Free",
+        description: "Nearly-new Whirlpool convertible refrigerator allowing freezer-to-fridge mode switching with adaptive cooling sensors.",
+        specs: {
+          "Capacity": "265 Litres",
+          "Door Type": "Convertible Double Door",
+          "Model Year": "2023",
+          "Finish": "Omega Steel",
+          "Cooling": "6th Sense Intellifresh"
+        },
+        checks: "✓ Convertible Modes Tested ✓ Zero Dent Exterior ✓ PCB Checked"
+      },
+      {
+        id: "GE-RF-204",
+        category: "Refrigerator",
+        brand: "Haier",
+        title: "Haier 320L Bottom Mounted Double Door Fridge",
+        year: 2021,
+        condition: "Value",
+        conditionScore: "8.0/10",
+        price: 16200,
+        mrp: 36990,
+        shortSpecs: "320L • Bottom Freezer • 1-Hr Icing Tech",
+        description: "Ergonomic bottom-freezer design so you bend 90% less for daily vegetables and milk. Minor side scuff, 100% cooling performance.",
+        specs: {
+          "Capacity": "320 Litres (Large Family)",
+          "Door Type": "Bottom Mounted Frost-Free",
+          "Model Year": "2021",
+          "Technology": "Twin Inverter + 1-Hr Icing",
+          "Shelves": "4 Toughened Glass"
+        },
+        checks: "✓ 1-Hr Icing Passed ✓ Thermostat Calibrated ✓ Deep Cleaned"
+      },
+      {
+        id: "GE-WM-301",
+        category: "Washing Machine",
+        brand: "Bosch",
+        title: "Bosch 7 kg Inverter Front Load Washing Machine",
+        year: 2022,
+        condition: "Mint",
+        conditionScore: "9.5/10",
+        price: 16500,
+        mrp: 34900,
+        shortSpecs: "7 kg • 1200 RPM • In-Built Heater • Quiet EcoSilence",
+        description: "German-engineered Bosch front loader with hot-water allergen wash, VarioDrum gentle care, and low water usage.",
+        specs: {
+          "Capacity": "7.0 kg (Family of 3-4)",
+          "Type": "Fully Automatic Front Load",
+          "Spin Speed": "1200 RPM",
+          "Model Year": "2022",
+          "Heater": "Built-in Hot Water (up to 60°C)"
+        },
+        checks: "✓ Bearing & Shock Absorber Tested ✓ Heater Verified ✓ Drum Descaled"
+      },
+      {
+        id: "GE-WM-302",
+        category: "Washing Machine",
+        brand: "LG",
+        title: "LG 6.5 kg Smart Inverter Top Load Automatic",
+        year: 2022,
+        condition: "Good",
+        conditionScore: "8.5/10",
+        price: 10800,
+        mrp: 21990,
+        shortSpecs: "6.5 kg • TurboDrum • Soft Closing Glass Lid",
+        description: "Smooth and silent LG TurboDrum top-loading washing machine with auto-restart and lint filter.",
+        specs: {
+          "Capacity": "6.5 kg",
+          "Type": "Fully Automatic Top Load",
+          "Spin Speed": "700 RPM",
+          "Model Year": "2022",
+          "Tub Material": "Stainless Steel"
+        },
+        checks: "✓ Inlet Valve & Drain Pump New ✓ Spin Balance Checked ✓ Inlet Pipe Included"
+      },
+      {
+        id: "GE-WM-303",
+        category: "Washing Machine",
+        brand: "IFB",
+        title: "IFB 6 kg Senator Front Load Washing Machine",
+        year: 2021,
+        condition: "Mint",
+        conditionScore: "9.0/10",
+        price: 13900,
+        mrp: 28500,
+        shortSpecs: "6 kg • Aqua Energie • Crescent Moon Drum",
+        description: "Built specifically for Indian hard-water conditions with Aqua Energie water softener and Cradle Wash for delicates.",
+        specs: {
+          "Capacity": "6.0 kg (1-3 Members)",
+          "Type": "Fully Automatic Front Load",
+          "Spin Speed": "1000 RPM",
+          "Model Year": "2021",
+          "Programs": "14 Wash Programs"
+        },
+        checks: "✓ Hard-Water Scale Cleaned ✓ Door Lock & Seal Checked ✓ Full Load Spin Tested"
+      },
+      {
+        id: "GE-WM-304",
+        category: "Washing Machine",
+        brand: "Whirlpool",
+        title: "Whirlpool 7.5 kg Semi-Automatic Top Load Washer",
+        year: 2022,
+        condition: "Value",
+        conditionScore: "8.5/10",
+        price: 6400,
+        mrp: 13200,
+        shortSpecs: "7.5 kg • Ace Wash Station • Collar Scrubber",
+        description: "Budget-friendly twin-tub semi-automatic washer with powerful 1400 RPM spin dryer and rust-proof body.",
+        specs: {
+          "Capacity": "7.5 kg",
+          "Type": "Semi-Automatic Twin Tub",
+          "Spin Speed": "1400 RPM Dryer",
+          "Model Year": "2022",
+          "Body": "Rust-Proof Polypropylene"
+        },
+        checks: "✓ Wash & Spin Motors Tested ✓ Timer Knobs Smooth ✓ Drain Hose Included"
+      }
+    ];
+
+    // State
+    let state = {
+      category: "All",
+      brand: "All",
+      condition: "All",
+      sort: "featured",
+      search: "",
+      cart: JSON.parse(localStorage.getItem("gousiya_cart") || "[]"),
+      soldIds: JSON.parse(localStorage.getItem("gousiya_sold") || "[]")
+    };
+
+    // Crisp custom SVG product illustrations
+    function getApplianceSVG(item, size = 145) {
+      if (item.category === "TV") {
+        const screenColors = item.brand === "Sony" ? "#0ea5e9" : item.brand === "LG" ? "#8b5cf6" : item.brand === "Samsung" ? "#14b8a6" : "#f59e0b";
+        return `
+          <svg width="${size}" height="${size * 0.78}" viewBox="0 0 180 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="12" y="14" width="156" height="94" rx="5" fill="#0f172a" stroke="#334155" stroke-width="3"/>
+            <rect x="18" y="20" width="144" height="82" rx="2" fill="url(#tvgrad-${item.id})"/>
+            <defs>
+              <linearGradient id="tvgrad-${item.id}" x1="18" y1="20" x2="162" y2="102" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#0f172a"/>
+                <stop offset="0.5" stop-color="${screenColors}"/>
+                <stop offset="1" stop-color="#1e293b"/>
+              </linearGradient>
+            </defs>
+            <circle cx="90" cy="61" r="16" fill="rgba(255,255,255,0.18)"/>
+            <polygon points="85,53 85,69 99,61" fill="#ffffff"/>
+            <rect x="78" y="108" width="24" height="12" fill="#334155"/>
+            <rect x="52" y="120" width="76" height="6" rx="3" fill="#1e293b"/>
+          </svg>
+        `;
+      }
+
+      if (item.category === "Refrigerator") {
+        const isSingle = item.title.toLowerCase().includes("single door");
+        const bodyColor = item.brand === "LG" ? "#cbd5e1" : item.brand === "Samsung" ? "#94a3b8" : item.brand === "Whirlpool" ? "#cbd5e1" : "#e2e8f0";
+        return `
+          <svg width="${size * 0.72}" height="${size * 0.9}" viewBox="0 0 120 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="24" y="10" width="72" height="128" rx="8" fill="${bodyColor}" stroke="#475569" stroke-width="2.5"/>
+            ${isSingle ? `
+              <rect x="33" y="34" width="5" height="34" rx="2.5" fill="#334155"/>
+              <rect x="28" y="114" width="64" height="18" rx="3" fill="#94a3b8" opacity="0.45"/>
+            ` : `
+              <line x1="24" y1="56" x2="96" y2="56" stroke="#475569" stroke-width="2.5"/>
+              <rect x="32" y="22" width="4" height="22" rx="2" fill="#334155"/>
+              <rect x="32" y="68" width="4" height="36" rx="2" fill="#334155"/>
+              <rect x="74" y="24" width="12" height="6" rx="2" fill="#0f766e"/>
+            `}
+            <rect x="30" y="138" width="10" height="5" rx="2" fill="#334155"/>
+            <rect x="80" y="138" width="10" height="5" rx="2" fill="#334155"/>
+          </svg>
+        `;
+      }
+
+      // Washing Machine
+      const isFrontLoad = item.title.toLowerCase().includes("front load");
+      const isSemi = item.title.toLowerCase().includes("semi");
+      if (isFrontLoad) {
+        return `
+          <svg width="${size * 0.8}" height="${size * 0.9}" viewBox="0 0 130 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="12" width="90" height="120" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2.5"/>
+            <line x1="20" y1="36" x2="110" y2="36" stroke="#cbd5e1" stroke-width="2"/>
+            <rect x="28" y="19" width="22" height="10" rx="2" fill="#cbd5e1"/>
+            <circle cx="65" cy="24" r="6" fill="#334155"/>
+            <rect x="82" y="20" width="18" height="8" rx="2" fill="#0f172a"/>
+            <circle cx="65" cy="82" r="30" fill="#334155" stroke="#94a3b8" stroke-width="4"/>
+            <circle cx="65" cy="82" r="21" fill="#bae6fd"/>
+            <path d="M47 85 Q65 73 83 85 A21 21 0 0 1 47 85 Z" fill="#0284c7" opacity="0.55"/>
+          </svg>
+        `;
+      }
+      if (isSemi) {
+        return `
+          <svg width="${size * 0.88}" height="${size * 0.88}" viewBox="0 0 150 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="16" y="18" width="118" height="106" rx="8" fill="#f8fafc" stroke="#475569" stroke-width="2.5"/>
+            <rect x="22" y="24" width="60" height="16" rx="3" fill="#e2e8f0" stroke="#94a3b8"/>
+            <rect x="88" y="24" width="40" height="16" rx="3" fill="#0f766e" opacity="0.85"/>
+            <circle cx="40" cy="48" r="4" fill="#334155"/>
+            <circle cx="56" cy="48" r="4" fill="#334155"/>
+            <circle cx="108" cy="48" r="4" fill="#334155"/>
+            <line x1="84" y1="58" x2="84" y2="124" stroke="#cbd5e1" stroke-width="2"/>
+          </svg>
+        `;
+      }
+      // Top Load
+      return `
+        <svg width="${size * 0.8}" height="${size * 0.9}" viewBox="0 0 130 145" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="22" y="16" width="86" height="116" rx="8" fill="#e2e8f0" stroke="#475569" stroke-width="2.5"/>
+          <rect x="26" y="12" width="78" height="14" rx="4" fill="#1e293b"/>
+          <rect x="34" y="28" width="62" height="10" rx="2" fill="#0f766e"/>
+          <circle cx="90" cy="33" r="2.5" fill="#5eead4"/>
+          <rect x="38" y="54" width="54" height="62" rx="4" fill="#cbd5e1"/>
+        </svg>
+      `;
+    }
+
+    function formatINR(num) {
+      return "₹" + num.toLocaleString("en-IN");
+    }
+
+    function getDiscountPct(price, mrp) {
+      return Math.round(((mrp - price) / mrp) * 100);
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => toast.classList.remove("show"), 2600);
+    }
+
+    function initBrandOptions() {
+      const brandSelect = document.getElementById("brandFilter");
+      const brands = [...new Set(INVENTORY.map(i => i.brand))].sort();
+      brands.forEach(b => {
+        const opt = document.createElement("option");
+        opt.value = b;
+        opt.textContent = b;
+        brandSelect.appendChild(opt);
+      });
+    }
+
+    function updateCategoryCounts() {
+      ["TV", "Refrigerator", "Washing Machine"].forEach(cat => {
+        const available = INVENTORY.filter(i => i.category === cat && !state.soldIds.includes(i.id)).length;
+        const el = document.getElementById(`count-${cat}`);
+        if (el) el.textContent = `${available} Available`;
+      });
+    }
+
+    function getFilteredProducts() {
+      const q = state.search.trim().toLowerCase();
+      let list = INVENTORY.filter(item => {
+        if (state.category !== "All" && item.category !== state.category) return false;
+        if (state.brand !== "All" && item.brand !== state.brand) return false;
+        if (state.condition !== "All" && item.condition !== state.condition) return false;
+        if (q) {
+          const hay = `${item.title} ${item.brand} ${item.category} ${item.shortSpecs}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (state.sort === "price-asc") list.sort((a, b) => a.price - b.price);
+      else if (state.sort === "price-desc") list.sort((a, b) => b.price - a.price);
+      else if (state.sort === "savings") list.sort((a, b) => getDiscountPct(b.price, b.mrp) - getDiscountPct(a.price, a.mrp));
+
+      return list;
+    }
+
+    function renderProducts() {
+      const grid = document.getElementById("productGrid");
+      const list = getFilteredProducts();
+      document.getElementById("resultsCount").textContent =
+        `Showing ${list.length} ${list.length === 1 ? "appliance" : "appliances"}`;
+
+      if (list.length === 0) {
+        grid.innerHTML = `
+          <div class="empty-state" style="grid-column: 1 / -1;">
+            <h3>No matching appliances found</h3>
+            <p>We only stock TVs, Refrigerators, and Washing Machines. Try clearing your filters.</p>
+            <button class="btn btn-primary" onclick="resetFilters()">Reset All Filters</button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = list.map(item => {
+        const discount = getDiscountPct(item.price, item.mrp);
+        const inCart = state.cart.includes(item.id);
+        const isSold = state.soldIds.includes(item.id);
+        const condClass = item.condition === "Mint" ? "cond-mint" : item.condition === "Good" ? "cond-good" : "cond-value";
+
+        let actionBtn = `<button class="btn btn-primary" onclick="addToCart('${item.id}')">Add to Cart</button>`;
+        if (isSold) {
+          actionBtn = `<button class="btn btn-disabled" disabled>Booked / Sold</button>`;
+        } else if (inCart) {
+          actionBtn = `<button class="btn btn-added" onclick="openCart()">In Cart ✓</button>`;
+        }
+
+        return `
+          <article class="product-card">
+            <div class="product-visual">
+              <span class="badge-top-left ${condClass}">${item.condition} • ${item.conditionScore}</span>
+              <span class="badge-top-right">${discount}% OFF</span>
+              ${getApplianceSVG(item, 145)}
+            </div>
+            <div class="product-body">
+              <div class="product-meta-line">
+                <span>${item.category}</span>
+                <span>${item.brand} • ${item.year}</span>
+              </div>
+              <h3 class="product-title">${item.title}</h3>
+              <p class="product-specs">${item.shortSpecs}</p>
+              <div class="price-row">
+                <span class="price-now">${formatINR(item.price)}</span>
+                <span class="price-mrp">${formatINR(item.mrp)}</span>
+              </div>
+              <div class="card-actions">
+                <button class="btn btn-outline" onclick="openDetails('${item.id}')">View Specs</button>
+                ${actionBtn}
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    function selectCategory(cat) {
+      state.category = cat;
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.cat === cat);
+      });
+      renderProducts();
+      document.getElementById("categoryTabs").scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function resetFilters() {
+      state.category = "All";
+      state.brand = "All";
+      state.condition = "All";
+      state.sort = "featured";
+      state.search = "";
+      document.getElementById("searchInput").value = "";
+      document.getElementById("brandFilter").value = "All";
+      document.getElementById("conditionFilter").value = "All";
+      document.getElementById("sortSelect").value = "featured";
+      selectCategory("All");
+    }
+
+    // Cart Logic (Each second-hand item is a unique single unit)
+    function saveCart() {
+      localStorage.setItem("gousiya_cart", JSON.stringify(state.cart));
+      updateCartUI();
+      renderProducts();
+    }
+
+    function addToCart(id) {
+      if (state.soldIds.includes(id)) return;
+      if (!state.cart.includes(id)) {
+        state.cart.push(id);
+        saveCart();
+        const item = INVENTORY.find(i => i.id === id);
+        showToast(`Added ${item.brand} ${item.category} to cart`);
+      } else {
+        openCart();
+      }
+    }
+
+    function removeFromCart(id) {
+      state.cart = state.cart.filter(cid => cid !== id);
+      saveCart();
+    }
+
+    function updateCartUI() {
+      state.cart = state.cart.filter(id => !state.soldIds.includes(id));
+
+      const count = state.cart.length;
+      document.getElementById("cartCount").textContent = count;
+      document.getElementById("drawerCount").textContent = count;
+
+      const container = document.getElementById("cartItemsContainer");
+      const footer = document.getElementById("cartFooter");
+
+      if (count === 0) {
+        container.innerHTML = `
+          <div style="text-align:center;padding:48px 16px;color:var(--text-muted);">
+            <p style="font-size:1rem;font-weight:600;color:var(--text);margin-bottom:6px;">Your cart is empty</p>
+            <p style="font-size:0.86rem;">Browse our tested second-hand TVs, Refrigerators, and Washing Machines.</p>
+          </div>
+        `;
+        footer.style.display = "none";
+        return;
+      }
+
+      let subtotal = 0;
+      let mrpTotal = 0;
+
+      container.innerHTML = state.cart.map(id => {
+        const item = INVENTORY.find(i => i.id === id);
+        if (!item) return "";
+        subtotal += item.price;
+        mrpTotal += item.mrp;
+        return `
+          <div class="cart-item">
+            <div class="cart-thumb">${getApplianceSVG(item, 48)}</div>
+            <div class="cart-item-info">
+              <h4>${item.title}</h4>
+              <span>${item.condition} Condition • ${item.year}</span>
+              <div class="cart-item-price">${formatINR(item.price)}</div>
+            </div>
+            <button class="remove-btn" onclick="removeFromCart('${item.id}')">Remove</button>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("cartSubtotal").textContent = formatINR(subtotal);
+      document.getElementById("cartSavings").textContent = formatINR(mrpTotal - subtotal);
+      document.getElementById("cartTotal").textContent = formatINR(subtotal);
+      footer.style.display = "block";
+    }
+
+    // Drawers & Modals
+    function openCart() {
+      closeModals();
+      document.getElementById("overlay").classList.add("open");
+      document.getElementById("cartDrawer").classList.add("open");
+    }
+
+    function closeCart() {
+      document.getElementById("cartDrawer").classList.remove("open");
+      if (!document.querySelector(".modal.open")) {
+        document.getElementById("overlay").classList.remove("open");
+      }
+    }
+
+    function closeModals() {
+      document.querySelectorAll(".modal").forEach(m => m.classList.remove("open"));
+      document.getElementById("cartDrawer").classList.remove("open");
+      document.getElementById("overlay").classList.remove("open");
+    }
+
+    function openDetails(id) {
+      const item = INVENTORY.find(i => i.id === id);
+      if (!item) return;
+
+      document.getElementById("modalCategoryTag").textContent = `${item.category} • ${item.condition} (${item.conditionScore})`;
+      document.getElementById("modalTitle").textContent = item.title;
+      document.getElementById("modalVisual").innerHTML = getApplianceSVG(item, 190);
+      document.getElementById("modalPrice").textContent = formatINR(item.price);
+      document.getElementById("modalMrp").textContent = formatINR(item.mrp);
+      document.getElementById("modalDesc").textContent = item.description;
+
+      document.getElementById("modalSpecs").innerHTML = Object.entries(item.specs).map(([k, v]) => `
+        <div><span>${k}</span><span>${v}</span></div>
+      `).join("");
+
+      document.getElementById("modalChecks").textContent = item.checks;
+
+      const btn = document.getElementById("modalAddBtn");
+      const isSold = state.soldIds.includes(item.id);
+      const inCart = state.cart.includes(item.id);
+
+      if (isSold) {
+        btn.textContent = "Already Booked / Sold";
+        btn.className = "btn btn-disabled";
+        btn.disabled = true;
+        btn.onclick = null;
+      } else if (inCart) {
+        btn.textContent = "Go to Cart ✓";
+        btn.className = "btn btn-added";
+        btn.disabled = false;
+        btn.onclick = () => openCart();
+      } else {
+        btn.textContent = "Add to Cart";
+        btn.className = "btn btn-primary";
+        btn.disabled = false;
+        btn.onclick = () => {
+          addToCart(item.id);
+          closeModals();
+        };
+      }
+
+      document.getElementById("overlay").classList.add("open");
+      document.getElementById("detailModal").classList.add("open");
+    }
+
+    function openCheckout() {
+      if (state.cart.length === 0) return;
+      document.getElementById("cartDrawer").classList.remove("open");
+      updateCheckoutSummary();
+      document.getElementById("overlay").classList.add("open");
+      document.getElementById("checkoutModal").classList.add("open");
+    }
+
+    function updateCheckoutSummary() {
+      const deliveryType = document.getElementById("deliveryType").value;
+      const addrGroup = document.getElementById("addressGroup");
+      const addrInput = document.getElementById("custAddress");
+      const deliveryFee = deliveryType.startsWith("Home") ? 300 : 0;
+
+      if (deliveryFee === 0) {
+        addrGroup.style.display = "none";
+        addrInput.required = false;
+      } else {
+        addrGroup.style.display = "block";
+        addrInput.required = true;
+      }
+
+      const items = state.cart.map(id => INVENTORY.find(i => i.id === id)).filter(Boolean);
+      const subtotal = items.reduce((s, i) => s + i.price, 0);
+      const total = subtotal + deliveryFee;
+
+      document.getElementById("checkoutSummaryBox").innerHTML = `
+        <div style="display:flex;justify-content:space-between;margin-bottom:4px;">
+          <span>Appliances (${items.length})</span>
+          <strong>${formatINR(subtotal)}</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;margin-bottom:6px;">
+          <span>Delivery &amp; Live Demo</span>
+          <strong>${deliveryFee === 0 ? "Free" : formatINR(deliveryFee)}</strong>
+        </div>
+        <div style="display:flex;justify-content:space-between;border-top:1px solid #cbd5e1;padding-top:6px;font-size:0.98rem;">
+          <strong>Payable Amount</strong>
+          <strong style="color:var(--primary);">${formatINR(total)}</strong>
+        </div>
+      `;
+    }
+
+    // Event Listeners
+    document.getElementById("yearNow").textContent = new Date().getFullYear();
+
+    document.getElementById("categoryTabs").addEventListener("click", e => {
+      if (e.target.classList.contains("tab-btn")) {
+        selectCategory(e.target.dataset.cat);
+      }
+    });
+
+    document.getElementById("brandFilter").addEventListener("change", e => {
+      state.brand = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("conditionFilter").addEventListener("change", e => {
+      state.condition = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("sortSelect").addEventListener("change", e => {
+      state.sort = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", e => {
+      state.search = e.target.value;
+      renderProducts();
+    });
+
+    document.getElementById("openCartBtn").addEventListener("click", openCart);
+    document.getElementById("overlay").addEventListener("click", closeModals);
+    document.getElementById("deliveryType").addEventListener("change", updateCheckoutSummary);
+
+    document.getElementById("checkoutForm").addEventListener("submit", e => {
+      e.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const deliveryType = document.getElementById("deliveryType").value;
+      const payMethod = document.getElementById("payMethod").value;
+
+      const bookedItems = state.cart.map(id => INVENTORY.find(i => i.id === id)).filter(Boolean);
+      const deliveryFee = deliveryType.startsWith("Home") ? 300 : 0;
+      const total = bookedItems.reduce((s, i) => s + i.price, 0) + deliveryFee;
+      const orderId = "GE-" + Math.floor(100000 + Math.random() * 900000);
+
+      state.soldIds = [...new Set([...state.soldIds, ...state.cart])];
+      localStorage.setItem("gousiya_sold", JSON.stringify(state.soldIds));
+
+      state.cart = [];
+      saveCart();
+      updateCategoryCounts();
+
+      document.getElementById("checkoutModal").classList.remove("open");
+      document.getElementById("successMsg").textContent =
+        `Thank you, ${name}! Our Gousiya Electronics team will call you at ${phone} shortly to schedule your delivery/pickup.`;
+
+      document.getElementById("orderRefBox").innerHTML = `
+        <strong>Order Ref:</strong> ${orderId}<br/>
+        <strong>Items:</strong> ${bookedItems.map(i => i.title).join(", ")}<br/>
+        <strong>Fulfillment:</strong> ${deliveryType}<br/>
+        <strong>Payment:</strong> ${payMethod}<br/>
+        <strong>Total:</strong> ${formatINR(total)}
+      `;
+
+      document.getElementById("successModal").classList.add("open");
+      e.target.reset();
+    });
+
+    // Initialize
+    initBrandOptions();
+    updateCategoryCounts();
+    updateCartUI();
+    renderProducts();
+  </script>
+</body>
+</html>
