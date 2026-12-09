@@ -9,7 +9,6 @@ pipeline {
   stages {
     stage('Clone') {
       steps {
-        git url: 'https://github.com/4BD20CS104/A-Complete-DevOps-project.git'
         checkout scm
       }
     }
