@@ -15,6 +15,7 @@ pipeline {
 
     stage('Build Image') {
       steps {
+        git url: 'https://github.com/4BD20CS104/A-Complete-DevOps-project.git'
         sh 'docker build -t "$IMAGE_NAME:$IMAGE_TAG" .'
       }
     }
