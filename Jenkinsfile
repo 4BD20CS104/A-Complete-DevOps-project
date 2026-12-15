@@ -16,6 +16,7 @@ pipeline {
     stage('Build Image') {
       steps {
         sh 'docker build -t "$IMAGE_NAME:$IMAGE_TAG" .'
+	echo "Image build is completed successfully"
       }
     }
 
