@@ -38,7 +38,7 @@ pipeline {
 
     stage('Deploy to Kubernetes') {
       steps {
-        sh 'kubectl set image deployment/gousiya-electronics website="$IMAGE_NAME:$IMAGE_TAG"'
+        sh 'kubectl set image deployment/gousiya-electronics website="$IMAGE_NAME:$IMAGE_TAG" -n my-namespace'
       }
     }
   }
