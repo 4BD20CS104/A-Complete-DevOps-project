@@ -2,8 +2,8 @@ pipeline {
   agent any
 
   environment {
-    IMAGE_NAME = 'spidy786/gousiya-electronics'
-    IMAGE_TAG = "${BUILD_NUMBER}"
+    IMAGE_NAME = 'gousiya-electronics'
+    IMAGE_TAG = "v${BUILD_NUMBER}"
   }
 
   stages {
