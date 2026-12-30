@@ -23,7 +23,7 @@ pipeline {
     stage('Copy Kubeconfig') {
     steps {
         sh '''
-            docker cp /root/.kube/config-jenkins jenkins:/root/.kube/config
+            docker cp /c/Users/syedf/.kube/config-jenkins jenkins:/root/.kube/config
         '''
       }
     }
