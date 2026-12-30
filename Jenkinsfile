@@ -25,6 +25,7 @@ pipeline {
         sh '''
             docker cp ~/.kube/config jenkins:~/.kube/config
         '''
+      }
     }
 
     stage('Push Image') {
