@@ -20,6 +20,13 @@ pipeline {
       }
     }
 
+    stage('Copy Kubeconfig') {
+    steps {
+        sh '''
+            docker cp ~/.kube/config jenkins:~/.kube/config
+        '''
+    }
+
     stage('Push Image') {
       steps {
         withCredentials([
